@@ -9,6 +9,26 @@ import { copyFileSync } from 'node:fs';
 import { closeSync, fstatSync, openSync, readSync } from 'node:fs';
 import { join } from 'node:path';
 
+// PNG 签名校验（makefun news-image-20261203，2026-12-03 新增）：
+// 复制前先读 entry.png 的前 8 字节，确认是 PNG 魔数 89 50 4E 47 0D 0A 1A 0A，
+// 不符则抛错中止——防止坏图或非 PNG 被当作成品复制进 /output。Node 22、无网络、标准库。
+const PNG_SIGNATURE = [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a];
+{
+  const fd = openSync(new URL('./entry.png', import.meta.url), 'r');
+  try {
+    const head = Buffer.alloc(8);
+    readSync(fd, head, 0, 8, 0);
+    const ok = PNG_SIGNATURE.every((v, i) => head[i] === v);
+    if (!ok) {
+      const got = head.toString('hex');
+      const want = PNG_SIGNATURE.map((v) => v.toString(16).padStart(2, '0')).join(' ');
+      throw new Error(`entry.png is not a PNG: first bytes ${got} (expected ${want})`);
+    }
+  } finally {
+    closeSync(fd);
+  }
+}
+
 copyFileSync(new URL('./entry.png', import.meta.url), join(process.env.MAKEFUN_OUTPUT_DIR ?? '/output', 'entry.png'));
 
 // The gate's limits (reference/gate.json). The gate refuses a picture past them, not this program, which copies it
