@@ -1,7 +1,7 @@
 # makefun-news-image-20261203-eddiezhan
 
 make.fun 比赛 `news-image-20261203` 的参赛仓库：把 **3 December 2026** 当天的全球新闻
-画成一张 1024x1024、86,797 字节的 PNG 新闻日图（代码绘制的编辑插画，非新闻照片）。
+画成一张 1024x1024、小于 1 MiB 的 PNG 新闻日图（代码绘制的编辑插画，非新闻照片）。
 
 ## 运行
 
@@ -35,7 +35,7 @@ bash test.sh
 |---|---|---|
 | KYIV | DRONE STRIKE | 9 死 59 伤；德国使馆受损（12/2 袭击，12/3 报道伤亡数与使馆损坏） |
 | WASHINGTON | NVIDIA CEO HUANG · SENATE HEARING | 黄仁勋 12/3 出席参议院银行委员会 AI 出口管制公开听证 |
-| BEIJING | XI–KIM TALKS | 习近平与金正恩北京会谈、中南海茶叙（12/2–3 报道） |
+| BEIJING | XI–KIM TALKS · STATE VISIT IN CHINA | 习近平与金正恩北京会谈、中南海茶叙（12/2–3 报道） |
 | STRAIT OF HORMUZ | IRAN WARNS ON ENERGY TARGETS | 伊朗威胁打击地区能源设施；布伦特油价逼近 $95 |
 | MOZAMBIQUE | BUS COLLISION · 10 KILLED | Sofala 省公交相撞至少 10 死（12/3 报道） |
 

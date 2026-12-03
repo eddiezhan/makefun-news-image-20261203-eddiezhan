@@ -110,7 +110,8 @@ def main():
         d.line([(ccx+30, ccy+a), (ccx+38, ccy+a)], fill=ACCENT2, width=3)
 
     # ---- 3. BEIJING：会面（桌椅轮廓，不用人物肖像）----
-    panel(boxes_top[2], "BEIJING", ["XI–KIM TALKS", "PYONGYANG VISIT", "TEA MEETING"])
+    # 来源明确说明这是金正恩对中国的正式访问，避免误写成“访问平壤”。
+    panel(boxes_top[2], "BEIJING", ["XI–KIM TALKS", "STATE VISIT IN CHINA", "TEA AT ZHONGNANHAI"])
     x0, y0, x1, y1 = boxes_top[2]
     # 两国旗色块（★ 用画的多边形，避免字体缺字形）
     d.rectangle([x0+56, 176, x0+100, 202], fill=ACCENT)

@@ -29,7 +29,7 @@ NVIDIA 总裁兼 CEO 黄仁勋为唯一证人（Dirksen 参议院办公楼，直
 - TVBS（12/1 闭门约谈、12/3 公开直播与质询重点）
   https://news.tvbs.com.tw/entertainment/4058497
 
-## BEIJING — XI–KIM TALKS · PYONGYANG VISIT · TEA MEETING
+## BEIJING — XI–KIM TALKS · STATE VISIT IN CHINA · TEA AT ZHONGNANHAI
 
 金正恩对中国的正式访问：习近平 12/2 在中南海与金正恩夫妇茶叙（人民日报、光明日报
 12/3 头版报道）；此前双方会晤，金正恩随后访问天津（路透/KCNA）。
@@ -57,6 +57,8 @@ NVIDIA 总裁兼 CEO 黄仁勋为唯一证人（Dirksen 参议院办公楼，直
 
 莫桑比克中部 Sofala 省公交相撞，至少 10 死 4 伤（12/3 报道）。
 
+- 央视新闻（2026-12-03）：莫桑比克中部发生两客车相撞事故致 10 死 4 伤
+  https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=2435998236060006279&channelId=1119
 - 华尔街见闻早餐 2026-12-03（国际新闻栏：莫桑比克中部公交相撞至少 10 死）
   https://news.qq.com/rain/a/20261203A059K800
 
